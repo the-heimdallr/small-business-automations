@@ -21,4 +21,4 @@ All data in this repository is fictional sample data.
 | [pdf-quotes](pdf-quotes/) | Messy quotes typed in a chat message | ✅ Ready |
 | [weekly-sales-summary](weekly-sales-summary/) | Not knowing how the week went without doing the math | ✅ Ready |
 
-Built by [Javier Velazquez](https://github.com/the-heimdallr) · MIT License
+Built by [Javier Velazquez](https://perfil-javier.velaz.workers.dev) ([GitHub](https://github.com/the-heimdallr)). Need one of these tools adapted to your business? Get in touch through the website. · MIT License
